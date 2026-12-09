@@ -1,0 +1,70 @@
+const C3 = self.C3;
+self.C3_GetObjectRefTable = function () {
+	return [
+		C3.Plugins.Sprite,
+		C3.Behaviors.Sin,
+		C3.Behaviors.wrap,
+		C3.Plugins.TiledBg,
+		C3.Plugins.Touch,
+		C3.Plugins.Button,
+		C3.Plugins.Mouse,
+		C3.Behaviors.EightDir,
+		C3.Behaviors.Platform,
+		C3.Behaviors.solid,
+		C3.Plugins.Text,
+		C3.Plugins.Sprite.Cnds.OnCollision,
+		C3.Plugins.System.Acts.RestartLayout,
+		C3.Plugins.System.Acts.NextPrevLayout,
+		C3.Plugins.System.Cnds.EveryTick,
+		C3.Plugins.Sprite.Acts.MoveForward,
+		C3.Behaviors.EightDir.Cnds.IsMoving,
+		C3.Plugins.System.Acts.GoToLayout,
+		C3.Plugins.Button.Cnds.OnClicked
+	];
+};
+self.C3_JsPropNameTable = [
+	{Sine: 0},
+	{lola: 0},
+	{prize: 0},
+	{Wrap: 0},
+	{lasers: 0},
+	{laserbackround: 0},
+	{nextLevel: 0},
+	{backrounforround2: 0},
+	{Touch: 0},
+	{button: 0},
+	{Mouse: 0},
+	{"8Direction": 0},
+	{Platform: 0},
+	{Sprite: 0},
+	{Solid: 0},
+	{Sprite2: 0},
+	{Sprite3: 0},
+	{lasers20: 0},
+	{instructions: 0},
+	{howToPlay: 0},
+	{instruction: 0},
+	{youloose: 0},
+	{howToPlayy: 0}
+];
+
+self.InstanceType = {
+	lola: class extends self.ISpriteInstance {},
+	prize: class extends self.ISpriteInstance {},
+	lasers: class extends self.ISpriteInstance {},
+	laserbackround: class extends self.ITiledBackgroundInstance {},
+	nextLevel: class extends self.ISpriteInstance {},
+	backrounforround2: class extends self.ISpriteInstance {},
+	Touch: class extends self.IInstance {},
+	button: class extends self.IButtonInstance {},
+	Mouse: class extends self.IInstance {},
+	Sprite: class extends self.ISpriteInstance {},
+	Sprite2: class extends self.ISpriteInstance {},
+	Sprite3: class extends self.ISpriteInstance {},
+	lasers20: class extends self.ISpriteInstance {},
+	instructions: class extends self.ISpriteInstance {},
+	howToPlay: class extends self.ITextInstance {},
+	instruction: class extends self.ITextInstance {},
+	youloose: class extends self.ISpriteInstance {},
+	howToPlayy: class extends self.ISpriteInstance {}
+}
